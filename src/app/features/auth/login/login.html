@@ -1,0 +1,72 @@
+<div class="auth-wrapper">
+  <div class="card p-4 p-sm-5 w-100" style="max-width: 26rem">
+    <div class="text-center mb-4">
+      <i class="bi bi-building text-primary" style="font-size: 2.5rem"></i>
+      <h1 class="h4 mt-2 page-title app-brand">JC RestoBill Pro</h1>
+      <p class="text-muted small mb-0 auth-hint">Sign in to your account</p>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="submit()" appFormKeyboard novalidate>
+      @if (authError()) {
+        <div class="alert alert-danger py-2 small auth-hint" role="alert">{{ authError() }}</div>
+      }
+
+      <div class="mb-3">
+        <label class="form-label" for="username">Username</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-person"></i></span>
+          <input
+            id="username"
+            type="text"
+            class="form-control"
+            formControlName="username"
+            placeholder="Enter username"
+            [class.is-invalid]="invalid('username')"
+            autocomplete="username"
+            autocapitalize="off"
+            autofocus
+          />
+        </div>
+        @if (invalid('username')) {
+          <div class="invalid-feedback d-block auth-hint">{{ errorMessage('username') }}</div>
+        }
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label" for="password">Password</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-lock"></i></span>
+          <input
+            id="password"
+            type="password"
+            class="form-control"
+            formControlName="password"
+            placeholder="Enter password"
+            [class.is-invalid]="invalid('password')"
+            autocomplete="current-password"
+            autocapitalize="off"
+          />
+        </div>
+        @if (invalid('password')) {
+          <div class="invalid-feedback d-block auth-hint">{{ errorMessage('password') }}</div>
+        }
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100" [disabled]="submitting()">
+        @if (submitting()) {
+          <span class="spinner-border spinner-border-sm me-2"></span>
+        }
+        Sign in
+      </button>
+    </form>
+
+    <p class="text-center text-muted small mt-4 mb-0 auth-hint">
+      Use <span class="fw-semibold">admin</span> / <span class="fw-semibold">admin</span> to sign in.
+      <span class="d-block mt-1">Press <kbd>Enter</kbd> to move to the next field or sign in.</span>
+    </p>
+  </div>
+
+  <footer class="app-footer app-footer--auth">
+    © {{ year }} Mdleware Software Solutions. All rights reserved.
+  </footer>
+</div>

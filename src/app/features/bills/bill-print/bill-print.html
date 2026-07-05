@@ -1,0 +1,83 @@
+<app-page-loading [loading]="loading()" message="Loading bill…">
+<div class="bill-print-page">
+  @if (bill(); as b) {
+    <div class="bill-print-toolbar no-print d-flex flex-wrap gap-2 align-items-center">
+      <button type="button" class="btn btn-primary btn-sm" (click)="print()">
+        <i class="bi bi-printer me-1"></i>Print
+      </button>
+      <a routerLink="/bills" class="btn btn-outline-secondary btn-sm">Back to bills</a>
+      <span class="small text-muted">Press Ctrl+P or Enter to print</span>
+    </div>
+
+    <div class="bill-print-sheet print-area">
+      <div class="text-center mb-4">
+        <h1 class="h4 bill-print-sheet__title app-brand mb-1">{{ outletLabel(b.outlet) }}</h1>
+        <p class="small text-muted mb-0">Tax Invoice / Bill</p>
+      </div>
+
+      <div class="row small mb-3">
+        <div class="col-6">
+          <div><strong>Bill #:</strong> {{ b.billNo }}</div>
+          <div><strong>Date:</strong> {{ b.createdAt | date: 'dd MMM yyyy, hh:mm a' }}</div>
+          @if (b.customerName) {
+            <div><strong>Customer:</strong> {{ b.customerName }}</div>
+          }
+        </div>
+        <div class="col-6 text-end">
+          @if (b.billingType === 'gst') {
+            <div><strong>GST:</strong> {{ b.gstPercent }}%</div>
+          } @else {
+            <div>Non-GST bill</div>
+          }
+        </div>
+      </div>
+
+      <table class="table table-sm mb-3 bill-print-items">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Item</th>
+            <th class="text-end">Qty</th>
+            <th class="text-end">Rate</th>
+            <th class="text-end">Amount</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (item of b.items; track $index; let i = $index) {
+            <tr>
+              <td>{{ i + 1 }}</td>
+              <td>{{ item.description }}</td>
+              <td class="text-end">{{ item.quantity }}</td>
+              <td class="text-end">{{ item.unitPrice | inr }}</td>
+              <td class="text-end">{{ item.quantity * item.unitPrice | inr }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+
+      <div class="small bill-print-totals">
+        <div class="d-flex justify-content-between"><span>Subtotal</span><span>{{ b.subtotal | inr }}</span></div>
+        @if (b.billingType === 'gst') {
+          <div class="d-flex justify-content-between">
+            <span>GST ({{ b.gstPercent }}%)</span>
+            <span>{{ taxTotal(b) | inr }}</span>
+          </div>
+        }
+        <div class="d-flex justify-content-between fw-bold border-top pt-2 mt-2">
+          <span>Total</span>
+          <span>{{ b.total | inr }}</span>
+        </div>
+      </div>
+
+      <footer class="text-center small text-muted mt-4 pt-3 border-top">
+        © {{ year }} Mdleware Software Solutions. Thank you for dining with us!
+      </footer>
+    </div>
+  } @else if (!loading()) {
+    <div class="text-center text-muted py-5">
+      <p>Bill not found.</p>
+      <a routerLink="/bills" class="btn btn-outline-secondary btn-sm no-print">Back to bills</a>
+    </div>
+  }
+</div>
+</app-page-loading>

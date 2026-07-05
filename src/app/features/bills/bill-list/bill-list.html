@@ -1,0 +1,62 @@
+<app-page-loading [loading]="loading()" message="Loading bills…">
+<div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-4">
+  <div>
+    <h1 class="h3 page-title mb-0">Bills</h1>
+    <div class="page-meta"><span class="meta-text">{{ summary().total }} bill(s) in period</span></div>
+  </div>
+  <a routerLink="/bills/new" class="btn btn-primary btn-sm"><i class="bi bi-plus-lg me-1"></i>New Bill</a>
+</div>
+
+<div class="row g-3 mb-3 page-summary">
+  <div class="col-6 col-md-6"><div class="card page-stat page-stat--primary h-100"><div class="card-body"><div class="stat-label">Total bills</div><div class="stat-value">{{ summary().total }}</div></div></div></div>
+  <div class="col-6 col-md-6"><div class="card page-stat page-stat--info h-100"><div class="card-body"><div class="stat-label">Total billed</div><div class="stat-value">{{ summary().billed | inr }}</div></div></div></div>
+</div>
+
+<app-day-filter
+  [mode]="dayMode()"
+  (modeChange)="dayMode.set($event); onDayFilterChange()"
+  [selectedDate]="viewDate()"
+  (selectedDateChange)="viewDate.set($event); onDayFilterChange()"
+/>
+
+<div class="card page-main-card">
+  <div class="card-body">
+    <div class="table-toolbar mb-3">
+      <app-list-search placeholder="Search bill, customer, table…" [value]="search()" (valueChange)="onSearch($event)" />
+    </div>
+    @if (paged().length) {
+      <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th class="sortable-th" (click)="setSort('billNo')">Bill # <i class="bi {{ sortIcon('billNo') }}"></i></th>
+              <th class="d-none d-md-table-cell sortable-th" (click)="setSort('customer')">Customer <i class="bi {{ sortIcon('customer') }}"></i></th>
+              <th class="text-end sortable-th" (click)="setSort('total')">Total <i class="bi {{ sortIcon('total') }}"></i></th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (bill of paged(); track bill.id; let i = $index) {
+              <tr>
+                <td class="text-muted">{{ rowNumber(i) }}</td>
+                <td class="fw-semibold">{{ bill.billNo }}</td>
+                <td class="d-none d-md-table-cell">{{ bill.customerName || '—' }}</td>
+                <td class="text-end">{{ bill.total | inr }}</td>
+                <td class="text-end text-nowrap">
+                  <a [routerLink]="['/bills', bill.id, 'print']" class="btn btn-sm btn-outline-primary" target="_blank"><i class="bi bi-printer"></i></a>
+                  <a [routerLink]="['/bills', bill.id, 'edit']" class="btn btn-sm btn-outline-secondary ms-1"><i class="bi bi-pencil"></i></a>
+                  <button class="btn btn-sm btn-outline-danger ms-1" (click)="remove(bill.id, bill.billNo)"><i class="bi bi-trash"></i></button>
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      <app-pagination [total]="filtered().length" [pageSize]="pageSize" [page]="page()" (pageChange)="page.set($event)" />
+    } @else {
+      <div class="text-center text-muted py-5">No bills in selected period.</div>
+    }
+  </div>
+</div>
+</app-page-loading>

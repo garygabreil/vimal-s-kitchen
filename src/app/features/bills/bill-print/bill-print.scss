@@ -1,0 +1,67 @@
+.bill-print-page {
+  min-height: 100vh;
+  padding: 1.25rem;
+  background: #f4f6fa;
+}
+
+.bill-print-toolbar {
+  max-width: 42rem;
+  margin: 0 auto 1rem;
+}
+
+.bill-print-sheet {
+  max-width: 42rem;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  padding: 1.5rem;
+}
+
+.bill-print-sheet__title {
+  color: var(--rbs-primary, #991b1b);
+}
+
+.bill-print-items th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #64748b;
+}
+
+.bill-print-totals {
+  max-width: 16rem;
+  margin-left: auto;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  body {
+    background: #fff !important;
+  }
+
+  app-connectivity-banner,
+  app-toast-container,
+  .no-print {
+    display: none !important;
+  }
+
+  .bill-print-page {
+    min-height: auto;
+    padding: 0;
+    background: #fff;
+  }
+
+  .bill-print-sheet {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}

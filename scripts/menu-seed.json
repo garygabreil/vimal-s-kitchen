@@ -1,0 +1,737 @@
+[
+  {
+    "name": "CHICKEN BIRIYANI",
+    "category": "BIRIYANI",
+    "price": 171,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN 65 BIRIYANI",
+    "category": "BIRIYANI",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG BIRIYANI",
+    "category": "BIRIYANI",
+    "price": 129,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUTTON BIRIYANI",
+    "category": "BIRIYANI",
+    "price": 300,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KADAI MASALA BIRIYANI",
+    "category": "BIRIYANI",
+    "price": 229,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN FRIED RICE",
+    "category": "FRIED RICE",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN CHICKEN FRIED RICE",
+    "category": "FRIED RICE",
+    "price": 171,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG FRIED RICE",
+    "category": "FRIED RICE",
+    "price": 129,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN EGG FRIED RICE",
+    "category": "FRIED RICE",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN FRIED NOODLES",
+    "category": "FRIED NOODLES",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN CHICKEN FRIED NOODLES",
+    "category": "FRIED NOODLES",
+    "price": 157,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG FRIED NOODLES",
+    "category": "FRIED NOODLES",
+    "price": 129,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN EGG FRIED NOODLES",
+    "category": "FRIED NOODLES",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "VEG FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 114,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN VEG FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 129,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUSHROOM FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN MUSHROOM FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PANEER FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN PANEER FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 200,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GOBI FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN GOBI FRIED RICE",
+    "category": "VEG FRIED RICE",
+    "price": 200,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "VEG FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 114,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN VEG FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 129,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUSHROOM FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN MUSHROOM FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PANEER FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN PANEER FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 200,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GOBI FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "SCHEZWAN GOBI FRIED NOODLES",
+    "category": "VEG FRIED NOODLES",
+    "price": 200,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN 65",
+    "category": "STARTERS",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN LOLLIPOP (3 PIECES)",
+    "category": "STARTERS",
+    "price": 114,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN LOLLIPOP (5 PIECES)",
+    "category": "STARTERS",
+    "price": 171,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN 65 (BONELESS)",
+    "category": "STARTERS",
+    "price": 114,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN 65 LEG 1 PIECE",
+    "category": "STARTERS",
+    "price": 114,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KADAI 65",
+    "category": "STARTERS",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHILLI CHICKEN",
+    "category": "STARTERS",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN MANCHURIAN",
+    "category": "STARTERS",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GINGER CHICKEN",
+    "category": "STARTERS",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GARLIC CHICKEN",
+    "category": "STARTERS",
+    "price": 214,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PEPPER CHICKEN DRY",
+    "category": "STARTERS",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KADAI PEPPER DRY",
+    "category": "STARTERS",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PEPPER CHICKEN MASALA",
+    "category": "GRAVY",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHETTINADU CHICKEN MASALA",
+    "category": "GRAVY",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KADHAI CHICKEN MASALA",
+    "category": "GRAVY",
+    "price": 200,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "HYDERABADI CHICKEN MASALA",
+    "category": "GRAVY",
+    "price": 214,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PUNJABI CHICKEN MASALA",
+    "category": "GRAVY",
+    "price": 214,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "BUTTER CHICKEN MASALA",
+    "category": "GRAVY",
+    "price": 214,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG KEEMA MASALA",
+    "category": "GRAVY",
+    "price": 171,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PANEER BUTTER MASALA",
+    "category": "VEG GRAVY",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUSHROOM CHETTINADU MASALA",
+    "category": "VEG GRAVY",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GOBI CHETTINADU MASALA",
+    "category": "VEG GRAVY",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KADHAI PANEER MASALA",
+    "category": "VEG GRAVY",
+    "price": 200,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PANEER BURJI MASALA",
+    "category": "VEG GRAVY",
+    "price": 200,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PANEER 65",
+    "category": "VEG STARTERS",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GOBI 65",
+    "category": "VEG STARTERS",
+    "price": 143,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUSHROOM 65",
+    "category": "VEG STARTERS",
+    "price": 143,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PANEER MANCHURIAN",
+    "category": "VEG STARTERS",
+    "price": 200,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GOBI MANCHURIAN",
+    "category": "VEG STARTERS",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUSHROOM MANCHURIAN",
+    "category": "VEG STARTERS",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHILLI GOBI",
+    "category": "VEG STARTERS",
+    "price": 157,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHILLI PANEER",
+    "category": "VEG STARTERS",
+    "price": 186,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHILLI MUSHROOM",
+    "category": "VEG STARTERS",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PLAIN NAAN",
+    "category": "BREAD",
+    "price": 57,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "BUTTER NAAN",
+    "category": "BREAD",
+    "price": 71,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GARLIC NAAN",
+    "category": "BREAD",
+    "price": 86,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "VEG CLEAR SOUP",
+    "category": "SOUP",
+    "price": 57,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN CLEAR SOUP",
+    "category": "SOUP",
+    "price": 86,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUTTON BONE SOUP",
+    "category": "SOUP",
+    "price": 114,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUSHROOM CHETTINADU SOUP",
+    "category": "SOUP",
+    "price": 71,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GRILLED CHICKEN FULL",
+    "category": "GRILL / TANDOORI",
+    "price": 571,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GRILLED CHICKEN HALF",
+    "category": "GRILL / TANDOORI",
+    "price": 286,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "GRILLED CHICKEN QUARTER",
+    "category": "GRILL / TANDOORI",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "TANDOORI CHICKEN FULL",
+    "category": "GRILL / TANDOORI",
+    "price": 571,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "TANDOORI CHICKEN QUARTER",
+    "category": "GRILL / TANDOORI",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "BARBECUE CHICKEN FULL",
+    "category": "GRILL / TANDOORI",
+    "price": 571,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "BARBECUE CHICKEN HALF",
+    "category": "GRILL / TANDOORI",
+    "price": 286,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "BARBECUE CHICKEN QUARTER",
+    "category": "GRILL / TANDOORI",
+    "price": 143,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PAROTTA (1 SET)",
+    "category": "PAROTTA",
+    "price": 57,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "NOOL PAROTTA (2 SET)",
+    "category": "PAROTTA",
+    "price": 86,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CEYLON PAROTTA (1 SET)",
+    "category": "PAROTTA",
+    "price": 100,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PLAIN VEECHU",
+    "category": "PAROTTA",
+    "price": 43,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG VEECHU",
+    "category": "PAROTTA",
+    "price": 71,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG LAPPA",
+    "category": "PAROTTA",
+    "price": 86,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN LAPPA",
+    "category": "PAROTTA",
+    "price": 129,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG PAROTTA",
+    "category": "PAROTTA",
+    "price": 43,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHAPATI (1 SET)",
+    "category": "CHAPATI",
+    "price": 71,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "NON CHAPATI",
+    "category": "CHAPATI",
+    "price": 71,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN CHAPATI",
+    "category": "CHAPATI",
+    "price": 114,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "DOSA NICE",
+    "category": "DOSA",
+    "price": 43,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "FAN DOSA",
+    "category": "DOSA",
+    "price": 57,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PODI DOSA",
+    "category": "DOSA",
+    "price": 57,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "ONION DOSA",
+    "category": "DOSA",
+    "price": 57,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KAL DOSA (1 SET)",
+    "category": "DOSA",
+    "price": 43,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "ROAST DOSA",
+    "category": "DOSA",
+    "price": 86,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "ILAI PAROTA",
+    "category": "GRILLAND SPECIAL",
+    "price": 171,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN CURRY DOSA",
+    "category": "GRILLAND SPECIAL",
+    "price": 171,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KOTHU PAROTA",
+    "category": "GRILLAND SPECIAL",
+    "price": 129,
+    "isVeg": true,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "CHICKEN KOTHU PAROTA",
+    "category": "GRILLAND SPECIAL",
+    "price": 171,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG OMLETE",
+    "category": "EGG",
+    "price": 29,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "HALF BOIL",
+    "category": "EGG",
+    "price": 29,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "KURUMA BALLAC",
+    "category": "EGG",
+    "price": 36,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "FULL BOIL EGG",
+    "category": "EGG",
+    "price": 14,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "EGG CHUTNEY",
+    "category": "EGG",
+    "price": 43,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "MUTTA MASS",
+    "category": "EGG",
+    "price": 43,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  },
+  {
+    "name": "PODI MASS",
+    "category": "EGG",
+    "price": 43,
+    "isVeg": false,
+    "outlet": "vimals-kitchen"
+  }
+]

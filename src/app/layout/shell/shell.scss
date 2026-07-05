@@ -1,0 +1,218 @@
+.nav-loading-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 2100;
+  background: rgba(255, 255, 255, 0.15);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nav-loading-bar__progress {
+  height: 100%;
+  width: 35%;
+  background: var(--rbs-accent, #ea580c);
+  animation: nav-loading-slide 0.9s ease-in-out infinite;
+}
+
+@keyframes nav-loading-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.shell-body {
+  display: flex;
+  flex: 1;
+  align-items: stretch;
+}
+
+.connectivity-badge {
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fde68a;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.sidebar { width: 240px; }
+
+.shell-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+}
+
+.content { min-width: 0; width: 100%; }
+
+.nav-link {
+  color: #475569;
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-link:hover {
+  background-color: #f1f5f9;
+  color: var(--rbs-primary);
+}
+
+.nav-link.active {
+  color: var(--rbs-primary);
+  background-color: #fef2f2;
+  border-left-color: var(--rbs-accent);
+  font-weight: 600;
+}
+
+@media (min-width: 992px) {
+  .sidebar {
+    position: sticky;
+    top: 56px;
+    height: calc(100vh - 56px);
+    overflow-y: auto;
+  }
+}
+
+.outlet-picker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.35rem 0.25rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.outlet-picker__label {
+  align-items: center;
+  gap: 0.35rem;
+  padding-right: 0.15rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.72);
+  text-transform: uppercase;
+
+  i {
+    font-size: 0.85rem;
+    color: var(--rbs-accent, #ea580c);
+  }
+}
+
+.outlet-switch {
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.15rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.outlet-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0 0.85rem;
+  font-size: 0.72rem;
+  line-height: 1;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.82);
+  white-space: nowrap;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+
+  &:hover:not(.active) {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+
+  &.active {
+    background: #fff;
+    color: var(--rbs-primary);
+    border-color: #fff;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.18);
+  }
+
+  &__short {
+    display: none;
+  }
+
+  &__full {
+    display: inline;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .outlet-switch-btn {
+    padding: 0 0.65rem;
+
+    &__short {
+      display: inline;
+    }
+
+    &__full {
+      display: none;
+    }
+  }
+}
+
+.outlet-select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 8.5rem;
+}
+
+.outlet-select-wrap__icon {
+  position: absolute;
+  left: 0.65rem;
+  z-index: 1;
+  font-size: 0.85rem;
+  color: var(--rbs-accent, #ea580c);
+  pointer-events: none;
+}
+
+.outlet-select-wrap__chevron {
+  position: absolute;
+  right: 0.55rem;
+  z-index: 1;
+  font-size: 0.65rem;
+  color: var(--rbs-primary);
+  pointer-events: none;
+}
+
+.outlet-select {
+  width: 100%;
+  height: 34px;
+  padding: 0 1.75rem 0 2rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--rbs-primary);
+  background-color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+  appearance: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:focus {
+    outline: none;
+    border-color: var(--rbs-accent, #ea580c);
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.25);
+  }
+}
