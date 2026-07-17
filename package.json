@@ -1,7 +1,7 @@
 {
   "name": "restaurant-billing-system",
   "version": "0.0.0",
-  "description": "JC RestoBill Pro - restaurant billing built with Angular, Bootstrap and Firestore.",
+  "description": "JG RestoBill Pro - restaurant billing built with Angular, Bootstrap and Firestore.",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",

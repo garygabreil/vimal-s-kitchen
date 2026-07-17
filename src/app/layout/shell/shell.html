@@ -19,7 +19,7 @@
       </button>
       <a class="navbar-brand d-flex align-items-center gap-2 mb-0" routerLink="/bills">
         <i class="bi bi-building"></i>
-        <span class="fw-semibold app-brand">JC RestoBill Pro</span>
+        <span class="fw-semibold app-brand">JG RestoBill Pro</span>
       </a>
     </div>
 
@@ -59,7 +59,10 @@
         </div>
       </div>
       @if (!connectivity.online()) {
-        <span class="connectivity-badge d-flex align-items-center gap-1" title="No internet connection">
+        <span
+          class="connectivity-badge d-flex align-items-center gap-1"
+          title="No internet connection"
+        >
           <i class="bi bi-wifi-off"></i>
           <span class="d-none d-md-inline">Offline</span>
         </span>
@@ -75,7 +78,9 @@
         </button>
         <ul class="dropdown-menu dropdown-menu-end">
           <li>
-            <span class="dropdown-item-text small text-muted">{{ '@' + (user()?.username || '') }}</span>
+            <span class="dropdown-item-text small text-muted">{{
+              '@' + (user()?.username || '')
+            }}</span>
           </li>
           <li><hr class="dropdown-divider" /></li>
           <li>
@@ -89,10 +94,19 @@
   </nav>
 
   <div class="shell-body">
-    <div class="offcanvas-lg offcanvas-start sidebar bg-white border-end" tabindex="-1" id="sidebar">
+    <div
+      class="offcanvas-lg offcanvas-start sidebar bg-white border-end"
+      tabindex="-1"
+      id="sidebar"
+    >
       <div class="offcanvas-header d-lg-none">
         <h5 class="offcanvas-title">Menu</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar"></button>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          data-bs-target="#sidebar"
+        ></button>
       </div>
       <div class="offcanvas-body p-0">
         <ul class="nav flex-column py-3">
